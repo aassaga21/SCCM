@@ -597,12 +597,22 @@ Utiliser **CMTrace** (inclus dans le répertoire `Tools` de l'ISO SCCM) pour lir
 
 ## 7. Ressources
 
-- [Microsoft Learn — Documentation SCCM officielle](https://learn.microsoft.com/fr-fr/mem/configmgr/)
-- [Supported configurations for SCCM](https://learn.microsoft.com/fr-fr/mem/configmgr/core/plan-design/configs/supported-configurations)
-- [SQL Server 2022 Evaluation](https://www.microsoft.com/fr-fr/sql-server/sql-server-downloads)
-- [Deploy Happiness — tutoriels lab SCCM](https://www.deployhappiness.com)
-- [System Center Dudes — guides communauté](https://www.systemcenterdudes.com)
-- CMTrace : inclus dans le répertoire `Tools` de l'ISO SCCM
+## 7. Ressources
+
+### 📥 Liens de téléchargement des outils
+
+| Outil | Version utilisée | Lien officiel |
+|---|---|---|
+| VMware Workstation Pro | 17.x | [Télécharger](https://www.vmware.com/products/workstation-pro.html) |
+| Windows Server 2022 | Évaluation 180 jours | [Télécharger](https://www.microsoft.com/fr-fr/evalcenter/evaluate-windows-server-2022) |
+| Windows 10/11 Pro | — | [Télécharger via Media Creation Tool](https://www.microsoft.com/fr-fr/software-download/windows11) |
+| SQL Server 2022 | Évaluation | [Télécharger](https://go.microsoft.com/fwlink/p/?linkid=2215158) |
+| SQL Server Management Studio (SSMS) | Dernière version | [Télécharger](https://aka.ms/ssmsfullsetup) |
+| SCCM Current Branch (ConfigMgr) | Évaluation via VS Dev Essentials | [Accès Visual Studio Subscriptions](https://my.visualstudio.com/Downloads) |
+| Windows ADK (Assessment & Deployment Kit) | Pour Windows 11 24H2 | [Télécharger](https://go.microsoft.com/fwlink/?linkid=2289980) |
+| Windows PE Add-on (WinPE) | Pour Windows 11 24H2 | [Télécharger](https://go.microsoft.com/fwlink/?linkid=2289981) |
+| Sophos Firewall (SFOS) | 22.x (Home Use / Lab) | [Télécharger](https://www.sophos.com/fr-fr/products/free-tools/sophos-xg-firewall-home-edition) |
+| CMTrace | Inclus dans l'ISO SCCM | `SCCM ISO\SMSSETUP\Tools\CMTrace.exe` |
 
 ---
 
